@@ -151,16 +151,16 @@ footer{border-top:1px solid var(--line);padding:20px 0;color:var(--mute);font-si
   </div>
 </section>
 
-<footer><div class="wrap">Ultron 1.6.5 pour Windows et Mac · 22 décembre 2026</div></footer>
+<footer><div class="wrap">Ultron 1.6.6 pour Windows et Mac · 22 décembre 2026</div></footer>
 
 <script>
 {
   const BASE = "https://github.com/jeanrochrenucci21-boop/ultron-telechargement/releases/latest/download/";
   const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>';
   const FILES = {
-    win: { f: "Ultron-Installateur.exe", label: "Télécharger pour Windows", meta: "Windows 10 ou 11 (64 bits) · 116 Mo", sha: "0D6CC28CB2B41C5807DADD311E617A5D2B89AE5741D7322E4D4E55AB47C5124A" },
-    arm: { f: "Ultron-Mac-arm64.zip", label: "Mac à puce Apple", meta: "macOS 12 ou plus récent · 116 Mo", sha: "5D1476C772114BBB3E63D34F63215FB3CD49DB9B416EDCFDA3CB98B7315C9A2C" },
-    x64: { f: "Ultron-Mac-x64.zip", label: "Mac Intel", meta: "macOS 12 ou plus récent · 122 Mo", sha: "F2039F4E6DA12B211B216C7EC987460C6330D083E3587952461F50FE3261E98E" },
+    win: { f: "Ultron-Installateur.exe", label: "Télécharger pour Windows", meta: "Windows 10 ou 11 (64 bits) · 116 Mo", sha: "91F0CA855AF056896F875C91DD070987A210B330F6EBDD575CF532691D739FB2" },
+    arm: { f: "Ultron-Mac-arm64.zip", label: "Mac à puce Apple", meta: "macOS 12 ou plus récent · 116 Mo", sha: "439A4AA6513B4E49D805BC7E009447DF4C2BFD836A015C9A42BE81764430466D" },
+    x64: { f: "Ultron-Mac-x64.zip", label: "Mac Intel", meta: "macOS 12 ou plus récent · 122 Mo", sha: "0BA70ADB5F8BCAE74C5604F016B58B0386E7BE52DF8FC86AC46EC9D05C0AA48D" },
   };
   const isMac = /Macintosh|Mac OS X/.test(navigator.userAgent) && !/iPhone|iPad/.test(navigator.userAgent);
   const order = isMac ? ["arm", "x64", "win"] : ["win", "arm", "x64"];
