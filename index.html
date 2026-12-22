@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Télécharger Ultron</title>
+<meta name="claude:search" content="Page de téléchargement de l'application Windows Ultron, avec un bouton de téléchargement, une capture d'écran et les étapes d'installation. Explique comment créer son compte avec une clé de licence, essayer la démo et où ajouter camions, employés et clients.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1630);--ink:light-dark(#141a2e,#eef1fa);--mute:light-dark(#5a6278,#a9b1c8);--navy:#1d3a8f;--band:light-dark(#1d3a8f,#16295f);--red:#c22f3a;--line:light-dark(#e3e7f0,#26325a);--card:light-dark(#f4f6fb,#152045)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.05;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+code{overflow-wrap:anywhere}
+a{color:inherit}
+:focus-visible{outline:3px solid #ffd34d;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--band);color:#fff;border-bottom:6px solid var(--red)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center;padding-top:48px;padding-bottom:48px}
+.logo{font:800 22px/1 Archivo,sans-serif;letter-spacing:.06em;margin-bottom:28px}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+.hero p{font-size:19px;max-width:30em;color:#dfe6fb;margin:16px 0 28px}
+.dl{display:inline-flex;align-items:center;gap:12px;background:#fff;color:var(--navy);font:700 18px/1 Archivo,sans-serif;padding:18px 26px;border-radius:10px;text-decoration:none;min-height:56px}
+.dl:hover{background:#ffe9a8}
+.dl[aria-disabled=true]{opacity:.65;pointer-events:none}
+.dl svg{width:22px;height:22px}
+.dls{display:flex;flex-wrap:wrap;gap:12px}
+.dl.alt{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}
+.dl.alt:hover{background:rgba(255,255,255,.12)}
+.meta{font-size:15px;color:#c4cff2;margin-top:12px}
+.shot{border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.35);width:100%;height:auto;display:block;border:1px solid rgba(255,255,255,.2)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:32px}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="logo">ULTRON</div>
+      <h1>Ultron pour Windows et Mac</h1>
+      <p>Vos lettres de voiture, factures et bons scannés en un geste, retrouvés en tapant n'importe quel mot écrit dessus. Vos camions, vos voyages et ce qu'on vous doit, au même endroit.</p>
+      <div class="dls" id="dls"></div>
+      <div class="meta" id="meta"></div>
+    </div>
+    <img class="shot" src="ecran.jpg" alt="Ultron ouvert sur le résumé de l'entreprise, avec la visite guidée qui propose de charger la démo" width="1280" height="800">
+  </div>
+</header>
+
+<style>
+.steps{padding:56px 0 24px}
+.steps h2,.where h2,.check h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:24px}
+.steps ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.steps ol[hidden]{display:none}
+.steps li{counter-increment:s;border-top:4px solid var(--navy);padding-top:16px}
+.steps li::before{content:counter(s);font:800 40px/1 Archivo,sans-serif;color:var(--red);display:block;margin-bottom:10px}
+.steps h3{font-size:20px;margin-bottom:8px}
+.steps p{margin:0 0 8px;color:var(--mute)}
+.steps b{color:var(--ink)}
+.tabs{display:flex;gap:8px;margin:-8px 0 24px}
+.tabs button{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.tabs button[aria-selected=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.warn{background:var(--card);border-left:4px solid var(--red);padding:10px 12px;border-radius:0 8px 8px 0;font-size:15px}
+@media(max-width:900px){.steps ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps ol{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="steps">
+  <div class="wrap">
+    <h2>Installer et démarrer</h2>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" id="t-win" aria-selected="true">Windows</button>
+      <button type="button" role="tab" id="t-mac" aria-selected="false">Mac</button>
+    </div>
+    <ol id="os-win">
+      <li>
+        <h3>Téléchargez</h3>
+        <p>Cliquez sur « Télécharger pour Windows ». Le fichier <b>Ultron-Installateur.exe</b> arrive dans vos Téléchargements.</p>
+      </li>
+      <li>
+        <h3>Ouvrez le fichier</h3>
+        <p>Double-cliquez dessus. Ultron s'installe et s'ouvre tout seul.</p>
+        <p class="warn">Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur <b>Informations complémentaires</b>, puis <b>Exécuter quand même</b>.</p>
+      </li>
+      <li>
+        <h3>Créez votre compte</h3>
+        <p>Choisissez <b>Activer une licence</b> et tapez la clé reçue (ULTR-XXXX-XXXX-XXXX), le nom de l'entreprise, votre e-mail et un mot de passe.</p>
+      </li>
+      <li>
+        <h3>Essayez avec la démo</h3>
+        <p>La visite guidée propose de charger une flotte fictive pour tout essayer.</p>
+        <p class="warn">Avant de mettre vos vraies pages : <b>Paramètres → Données de démonstration → Effacer la démo</b>.</p>
+      </li>
+    </ol>
+    <ol id="os-mac" hidden>
+      <li>
+        <h3>Téléchargez</h3>
+        <p>Choisissez <b>Mac à puce Apple</b> (M1, M2, M3, M4 : la plupart des Mac depuis 2020) ou <b>Mac Intel</b>. Pour savoir : menu Apple  → À propos de ce Mac, ligne « Puce » ou « Processeur ».</p>
+      </li>
+      <li>
+        <h3>Rangez l'application</h3>
+        <p>Double-cliquez sur le fichier .zip téléchargé : <b>Ultron</b> apparaît. Glissez-le dans le dossier <b>Applications</b>.</p>
+      </li>
+      <li>
+        <h3>Ouvrez-la une première fois</h3>
+        <p>Ouvrez Ultron depuis Applications. Si le Mac affiche « Apple n'a pas pu vérifier… », cliquez sur Terminé.</p>
+        <p class="warn">Puis <b>Réglages Système → Confidentialité et sécurité</b>, en bas : <b>Ouvrir quand même</b>, et confirmez. C'est à faire une seule fois.</p>
+      </li>
+      <li>
+        <h3>Créez votre compte et essayez la démo</h3>
+        <p>Choisissez <b>Activer une licence</b> et tapez la clé reçue, puis chargez la démo proposée par la visite guidée.</p>
+        <p class="warn">Avant de mettre vos vraies pages : <b>Paramètres → Données de démonstration → Effacer la démo</b>.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.where{padding:40px 0 24px}
+.rows{display:grid;gap:0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row b{font-family:Archivo,sans-serif;font-size:18px}
+.row span{color:var(--mute)}
+.row em{font-style:normal;color:var(--ink);font-weight:600}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="where">
+  <div class="wrap">
+    <h2>Où ajouter quoi</h2>
+    <div class="rows" id="rows"></div>
+  </div>
+</section>
+
+<style>
+.check{padding:40px 0 64px}
+.check p{color:var(--mute);max-width:46em}
+.hash{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0}
+.hash code{flex:1 1 320px;font-size:14px}
+button{font:600 15px "Source Sans 3",sans-serif;background:var(--navy);color:#fff;border:0;border-radius:8px;padding:0 16px;min-height:44px;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:20px 0;color:var(--mute);font-size:14px}
+</style>
+<section class="check">
+  <div class="wrap">
+    <h2>Vérifier le fichier (facultatif)</h2>
+    <p>Pour être sûr que le fichier téléchargé est bien celui d'Ultron, sans modification. Sur Windows, dans PowerShell : <code>Get-FileHash $HOME\Downloads\Ultron-Installateur.exe</code>. Sur Mac, dans Terminal : <code>shasum -a 256 ~/Downloads/Ultron-Mac-*.zip</code>. Le résultat doit être exactement :</p>
+    <div id="hashes"></div>
+  </div>
+</section>
+
+<footer><div class="wrap">Ultron 1.6.5 pour Windows et Mac · 22 décembre 2026</div></footer>
+
+<script>
+{
+  const BASE = "https://github.com/jeanrochrenucci21-boop/ultron-telechargement/releases/latest/download/";
+  const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>';
+  const FILES = {
+    win: { f: "Ultron-Installateur.exe", label: "Télécharger pour Windows", meta: "Windows 10 ou 11 (64 bits) · 116 Mo", sha: "0D6CC28CB2B41C5807DADD311E617A5D2B89AE5741D7322E4D4E55AB47C5124A" },
+    arm: { f: "Ultron-Mac-arm64.zip", label: "Mac à puce Apple", meta: "macOS 12 ou plus récent · 116 Mo", sha: "5D1476C772114BBB3E63D34F63215FB3CD49DB9B416EDCFDA3CB98B7315C9A2C" },
+    x64: { f: "Ultron-Mac-x64.zip", label: "Mac Intel", meta: "macOS 12 ou plus récent · 122 Mo", sha: "F2039F4E6DA12B211B216C7EC987460C6330D083E3587952461F50FE3261E98E" },
+  };
+  const isMac = /Macintosh|Mac OS X/.test(navigator.userAgent) && !/iPhone|iPad/.test(navigator.userAgent);
+  const order = isMac ? ["arm", "x64", "win"] : ["win", "arm", "x64"];
+  document.getElementById("dls").innerHTML = order.map((k, i) =>
+    `<a class="dl${i ? " alt" : ""}" href="${BASE}${FILES[k].f}" download="${FILES[k].f}">${i ? "" : ICON}<span>${FILES[k].label}</span></a>`).join("");
+  document.getElementById("meta").textContent = isMac ? "Mac : " + FILES.arm.meta + " · aussi pour Windows 10 et 11" : FILES.win.meta + " · aussi pour Mac";
+  document.getElementById("hashes").innerHTML = Object.values(FILES).map((x) =>
+    `<div class="hash"><span style="flex:0 0 13em">${x.f}</span><code>${x.sha}</code><button type="button" data-sha="${x.sha}">Copier</button></div>`).join("");
+
+  const tab = (mac) => {
+    document.getElementById("t-win").setAttribute("aria-selected", String(!mac));
+    document.getElementById("t-mac").setAttribute("aria-selected", String(mac));
+    document.getElementById("os-win").hidden = mac;
+    document.getElementById("os-mac").hidden = !mac;
+  };
+  document.getElementById("t-win").addEventListener("click", () => tab(false));
+  document.getElementById("t-mac").addEventListener("click", () => tab(true));
+  tab(isMac);
+
+  const ROWS = [
+    ["Camions et chauffeurs", "Menu <em>Flotte</em> : « Ajouter un camion » (immatriculation, réservoir, chauffeur attitré) et « Ajouter un chauffeur » (nom et numéro WhatsApp)."],
+    ["Employés", "Menu <em>Équipe</em> : « Ajouter quelqu'un », avec son e-mail et son rôle (gérant, comptable, caissier, employé). Chacun ne voit que ce que son rôle permet."],
+    ["Clients", "Menu <em>Clients</em> → Fiches clients → « Nouvelle fiche ». Un client apparaît aussi tout seul dès qu'une de ses factures ou lettres de voiture est scannée."],
+    ["Voyages", "Menu <em>Voyages</em> → « Nouveau voyage ». Les papiers scannés s'y rangent tout seuls grâce au numéro de conteneur."],
+    ["Numéro WhatsApp de l'entreprise", "Menu <em>Paramètres</em> → Numéro WhatsApp Ultron. Tout ce qu'on y envoie arrive dans la page WhatsApp."],
+    ["Métier de l'entreprise", "Menu <em>Paramètres</em> → Métier de l'entreprise (transport routier au départ)."],
+  ];
+  document.getElementById("rows").innerHTML = ROWS.map(([t, d]) => `<div class="row"><b>${t}</b><span>${d}</span></div>`).join("");
+
+  document.getElementById("hashes").addEventListener("click", async (e) => {
+    const b = e.target.closest("button[data-sha]"); if (!b) return;
+    try { await navigator.clipboard.writeText(b.dataset.sha); b.textContent = "Copié"; } catch { b.textContent = "Sélectionnez le texte"; }
+  });
+}
+</script>
+</body>
+</html>
